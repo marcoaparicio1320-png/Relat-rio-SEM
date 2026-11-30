@@ -4,37 +4,106 @@
 
 \subsection{Plano de trabalhos e afetação de recursos}
 \begin{campotexto}
-\instrucao{Deve descrever a estrutura de gestão que pretende adotar, em particular a coordenação entre participantes, os encontros previstos e a estrutura de reporte. O desenvolvimento deste ponto dependerá da dimensão do projeto e, em particular, da existência de participantes de distintas entidades. Prevê-se uma duração máxima de 3 anos para o período financiado. Descrever mecanismos de tomada de decisão e demonstrar a sua adequação à dimensão e complexidade do projeto. Identificar os principais riscos do projeto e planos de contingência propostos. (Máx. 1000 caracteres)}
+\normalfont\color{black}
+O projeto Beyond Wheels será desenvolvido ao longo de 36 meses, segundo um plano estruturado em oito atividades, assegurando a articulação entre investigação, desenvolvimento, integração e validação tecnológica. A coordenação caberá ao Grupo 3, em colaboração com os Grupos 2 e 4, sendo os recursos afetos de acordo com as competências dos participantes e as necessidades de cada tarefa. Preveem-se reuniões mensais da equipa, reuniões trimestrais do consórcio e relatórios semestrais de progresso técnico e financeiro. A tomada de decisão será fundamentada nos resultados obtidos e na avaliação dos indicadores de desempenho, sob supervisão da coordenação. Os principais riscos incluem atrasos tecnológicos, incompatibilidade entre subsistemas, desvios orçamentais e desempenho energético insuficiente. Como medidas de contingência, prevê-se a revisão periódica do planeamento, a reafetação de recursos, a seleção de soluções tecnológicas alternativas e a validação progressiva dos subsistemas.
 \end{campotexto}
 
-\subsubsection{Lista de Milestones (designação, data, descrição)}
-\begin{campotexto}
-\instrucao{Um milestone ou marco é uma data em que se atingiu determinado objetivo ou se completou uma fase. Indique uma lista calendarizada de milestones, com uma periodicidade de cerca de 6 meses a 1 ano, que permita a avaliadores externos aferir se os trabalhos do projeto estão ou não a progredir para os objetivos apontados na candidatura. Preencher uma tabela por milestone, até um máximo de 6. Replicar a tabela consoante necessário.}
-\end{campotexto}
+\subsubsection{Lista de Milestones }
+%\begin{campotexto}
+%\instrucao{Um milestone ou marco é uma data em que se atingiu determinado objetivo ou se completou uma fase. Indique uma lista calendarizada de milestones, com uma periodicidade de cerca de 6 meses a 1 ano, que permita a avaliadores externos aferir se os trabalhos do projeto estão ou não a progredir para os objetivos apontados na candidatura. Preencher uma tabela por milestone, até um máximo de 6. Replicar a tabela consoante necessário.}
+%\end{campotexto}
 
 % --- Macro auxiliar para tabelas de milestones ---
-\newcommand{\tabelaMilestone}[1]{%
+\newcommand{\tabelaMilestone}[4]{%
   \begin{table}[H]
-  \centering\small
-  \begin{tabularx}{\textwidth}{L{0.34\textwidth} Y}
-    \toprule
-    \rowcolor{uatablehead}
-    \multicolumn{2}{l}{\sffamily\bfseries\color{uadark} #1} \\
-    \midrule
-    \sffamily\bfseries Designação do milestone (máx. 60 caracteres) & \\ \arrayrulecolor{uaborder}\hline
-    \sffamily\bfseries Data (dd/mm/aaaa) & \\ \hline
-    \sffamily\bfseries Descrição (máx. 300 caracteres) & \\
-    \arrayrulecolor{black}\bottomrule
-  \end{tabularx}
+    \centering\small
+    \begin{tabularx}{\textwidth}{L{0.34\textwidth} Y}
+      \toprule
+      \rowcolor{uatablehead}
+      \multicolumn{2}{l}{\sffamily\bfseries\color{uadark}
+      #1} \\
+      \midrule
+      \sffamily\bfseries Designação do milestone & #2 \\
+      \arrayrulecolor{uaborder}\hline
+      \sffamily\bfseries Data & #3 \\
+      \hline
+      \sffamily\bfseries Descrição & #4 \\
+      \arrayrulecolor{black}\bottomrule
+    \end{tabularx}
   \end{table}
 }
 
-\tabelaMilestone{MILESTONE 1}
-\tabelaMilestone{MILESTONE $n$}
+
+% --- MILESTONE 1 ---
+\tabelaMilestone
+{MILESTONE 1}
+{Definição dos requisitos técnicos e tecnológicos}
+{30/06/2027}
+{Conclusão da revisão do estado da arte, do benchmarking
+e da análise PESTEL, estabelecendo os requisitos técnicos,
+energéticos, ambientais e de segurança, bem como os
+indicadores de desempenho para avaliação das soluções
+propostas.}
+
+% --- MILESTONE 2 ---
+\tabelaMilestone
+{MILESTONE 2}
+{Seleção da solução de armazenamento energético}
+{30/06/2028}
+{Conclusão da avaliação comparativa das baterias de lítio,
+sódio e estado sólido, considerando o desempenho energético,
+a autonomia, a segurança, os custos e a gestão de fim de vida,
+culminando na seleção fundamentada da solução a integrar.}
+
+% --- MILESTONE 3 ---
+\tabelaMilestone
+{MILESTONE 3}
+{Desenvolvimento e validação da suspensão inteligente}
+{30/06/2028}
+{Conclusão do desenvolvimento e da validação computacional
+da suspensão ativa e preditiva, integrando sensores, atuadores
+e algoritmos de controlo inteligente, com avaliação do conforto,
+da estabilidade, da segurança e do consumo energético.}
+
+% --- MILESTONE 4 ---
+\tabelaMilestone
+{MILESTONE 4}
+{Desenvolvimento e validação do sistema regenerativo}
+{30/06/2028}
+{Conclusão do desenvolvimento e da validação computacional
+do sistema de regeneração energética, quantificando a energia
+recuperável, o rendimento de conversão e a influência do
+sistema no comportamento dinâmico da suspensão.}
+
+% --- MILESTONE 5 ---
+\tabelaMilestone
+{MILESTONE 5}
+{Conclusão da integração dos subsistemas tecnológicos}
+{31/12/2028}
+{Conclusão da integração dos sistemas de armazenamento
+energético, suspensão inteligente e regeneração de energia
+num demonstrador virtual, verificando a compatibilidade das
+interfaces mecânicas, elétricas e de controlo, em colaboração
+com o consórcio.}
+
+% --- MILESTONE 6 ---
+\tabelaMilestone
+{MILESTONE 6}
+{Validação global e avaliação da viabilidade do projeto}
+{31/12/2029}
+{Conclusão da validação e otimização da solução integrada,
+avaliando a sua viabilidade técnica, económica, energética
+e ambiental face às soluções convencionais, e estabelecimento
+de um plano de validação industrial e valorização dos resultados.}
 
 \subsubsection{Cronograma}
 \begin{campotexto}
-\instrucao{Descrever sumariamente a estrutura e lógica de estruturação do plano de trabalhos. Identificar as principais atividades e tarefas previstas em 3.3.6 e as suas relações e dependências. Resumir a calendarização e a associação às diferentes atividades dos milestones descritos em 4.2. Listar os entregáveis associados ao projeto, a sua associação às diferentes atividades e a sua calendarização. Apresentar um diagrama de Gantt com o plano das atividades e tarefas do projeto.}
+\normalfont\color{black}
+O plano de trabalhos do projeto Beyond Wheels encontra-se estruturado em oito atividades, distribuídas ao longo de 36 meses, entre janeiro de 2027 e dezembro de 2029. A sua organização assenta numa abordagem progressiva, iniciando-se com a revisão do estado da arte e a definição dos requisitos técnicos, seguida pelo desenvolvimento em paralelo das três vertentes tecnológicas: armazenamento energético, suspensão inteligente e regeneração de energia.
+
+A conclusão simultânea destas vertentes permitirá assegurar a compatibilização dos subsistemas e a sua posterior integração numa arquitetura comum. Após esta etapa, proceder-se-á à validação e otimização da solução integrada, avaliando o seu desempenho e a sua viabilidade técnica, económica, energética e ambiental.
+
+As atividades de gestão, coordenação, comunicação e divulgação decorrerão transversalmente ao longo do projeto. O acompanhamento da execução será assegurado através dos milestones definidos na secção anterior e dos entregáveis associados às diferentes tarefas, permitindo avaliar o cumprimento dos objetivos, identificar eventuais desvios e implementar medidas corretivas.
 \end{campotexto}
 
 \begin{table}[H]
