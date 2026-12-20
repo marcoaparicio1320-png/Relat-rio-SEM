@@ -2,14 +2,10 @@
 % Secção 8: Declaração de Uso de Inteligência Artificial
 % ==============================================================================
 
-\begin{campotexto}
-\instrucao{Os autores devem declarar de forma transparente qualquer utilização de ferramentas de Inteligência Artificial (IA) generativa na preparação desta proposta (ex.: revisão linguística, estruturação, pesquisa exploratória, apoio a código/LaTeX ou geração de elementos visuais). Assinalar a opção aplicável e preencher as tabelas seguintes. Caso não tenham sido utilizadas ferramentas de IA, assinalar a primeira opção e remover as tabelas.}
-\end{campotexto}
-
 \noindent\textbf{Declaração de utilização:} (assinalar com $\boxtimes$ a opção aplicável)
 \begin{itemize}[leftmargin=1.4em, itemsep=3pt, topsep=4pt]
   \item[$\square$] Os autores declaram que \textbf{não utilizaram} ferramentas de Inteligência Artificial generativa na elaboração deste documento.
-  \item[$\square$] Os autores declaram que \textbf{utilizaram} ferramentas de Inteligência Artificial generativa como apoio à elaboração deste documento, nos termos detalhados nas tabelas seguintes, assumindo total responsabilidade pela exatidão científica, originalidade, integridade e revisão crítica de todo o conteúdo apresentado.
+  \item[$\boxtimes$] Os autores declaram que \textbf{utilizaram} ferramentas de Inteligência Artificial generativa como apoio à elaboração deste documento, nos termos detalhados nas tabelas seguintes, assumindo total responsabilidade pela exatidão científica, originalidade, integridade e revisão crítica de todo o conteúdo apresentado.
 \end{itemize}
 
 \subsection{Ferramentas, modelos e finalidade de utilização}
@@ -27,9 +23,9 @@
   \sffamily\bfseries\textcolor{uadark}{Finalidade / Tarefa} &
   \sffamily\bfseries\textcolor{uadark}{Validação humana efetuada} \\
   \midrule
-  \instrucao{Ex.: ChatGPT (GPT-4o)} & \instrucao{dd/mm/aaaa} & \instrucao{Sec. 2 e 3} & \instrucao{Revisão linguística, clareza e síntese do resumo em inglês.} & \instrucao{Verificação integral da terminologia técnica e fidelidade ao texto original.} \\ \arrayrulecolor{uaborder}\hline
-  \instrucao{Ex.: Gemini (2.5 Pro)} & \instrucao{dd/mm/aaaa} & \instrucao{Sec. 5 e 6} & \instrucao{Apoio à estruturação de tabelas LaTeX e verificação de consistência.} & \instrucao{Revisão manual de todos os valores, fórmulas e código LaTeX.} \\ \hline
-  & & & & \\
+  ChatGPT (GPT-4o) & 26/11/2026 -- 01/12/2026 & Sec. 1.8, 2.1 e 2.2 & Apoio à redação inicial, reorganização textual e tradução/síntese do \textit{Abstract} em inglês. & Verificação da terminologia técnica, dos requisitos éticos (RGPD) e da fidelidade às ideias da equipa. \\ \arrayrulecolor{uaborder}\hline
+  Gemini (2.5 Pro) & 02/12/2026 -- 08/12/2026 & Sec. 3, 4, 5 e 6 & Reajuste redacional, organização e uniformização da linguagem académica dos textos inseridos no \textit{template}, incluindo a fundamentação das tarefas e do orçamento. & Revisão integral dos conteúdos técnicos, datas, metas e valores orçamentais calculados pela equipa. \\ \hline
+  Gemini (3 Pro) & 14/12/2026 -- 20/12/2026 & Sec. 2.3 e Geral & Geração do resumo visual (Figura~1 -- \textit{Graphical Abstract}) e revisão linguística final em português europeu e código \LaTeX{}. & Validação visual e técnica da Figura~1 face ao conteúdo da proposta e confirmação da coerência final do documento. \\
   \arrayrulecolor{black}\bottomrule
 \end{tabularx}
 \end{table}
@@ -48,9 +44,12 @@
   \sffamily\bfseries\textcolor{uadark}{\textit{Prompt} utilizado (texto ou síntese fiel)} &
   \sffamily\bfseries\textcolor{uadark}{Alterações e validação pelos autores} \\
   \midrule
-  \instrucao{P1 -- GPT-4o} & \instrucao{Sec. 2.2} & \instrucao{``Melhora a fluidez académica em inglês do seguinte resumo técnico mantendo todos os dados quantitativos: [\ldots]''} & \instrucao{Ajustados termos técnicos de engenharia mecânica e reduzido para cumprir o limite de 1000 caracteres.} \\ \arrayrulecolor{uaborder}\hline
-  \instrucao{P2 -- Gemini} & \instrucao{Sec. 6} & \instrucao{``Cria uma tabela em LaTeX com booktabs para distribuir cinco rubricas orçamentais por três anos.''} & \instrucao{Adaptadas as colunas, rubricas e preenchidos todos os valores com base nas cotações da equipa.} \\ \hline
-  & & & \\
+  P1 -- GPT-4o & Sec. 2.1 e 2.2 & ``Reorganiza o resumo do projeto em português para maior clareza e traduz para inglês académico mantendo o rigor técnico: [\ldots]'' & Ajustada a terminologia técnica de dinâmica veicular e baterias e validada a correspondência fiel entre ambos os resumos. \\ \arrayrulecolor{uaborder}\hline
+  P2 -- GPT-4o & Sec. 1.8 & ``Reformula os seguintes tópicos sobre impacto ambiental das baterias, segurança da suspensão ativa e RGPD num texto coeso e formal: [\ldots]'' & Confirmada a adequação regulamentar (RGPD e normas europeias de segurança) e integrados os pontos definidos pela equipa. \\ \hline
+  P3 -- Gemini 2.5 Pro & Sec. 3 e 4 & ``Reajusta e uniformiza a linguagem académica dos textos de excelência técnico-científica e impacto, articulando a análise PESTEL com os objetivos: [\ldots]'' & Revistos todos os conceitos científicos, eliminadas generalizações e validado o alinhamento com as metas do consórcio. \\ \hline
+  P4 -- Gemini 2.5 Pro & Sec. 5 e 6 & ``Reorganiza a fundamentação textual das tarefas, dos riscos e das rubricas orçamentais já preenchidas no \textit{template}, mantendo todos os valores e datas: [\ldots]'' & Verificados manualmente todos os prazos do cronograma, percentagens, somatórios e custos unitários nas tabelas do \textit{template}. \\ \hline
+  P5 -- Gemini 3 Pro & Sec. 2.3 & ``Gera um resumo visual (\textit{Graphical Abstract}) horizontal para o projeto Beyond Wheels com quatro blocos: desafios atuais, metodologia, tecnologias e resultados esperados.'' & Validada a legibilidade, a coerência visual com o esquema de cores do relatório e a exatidão dos termos técnicos na imagem. \\ \hline
+  P6 -- Gemini 3 Pro & Geral & ``Efetua uma revisão ortográfica e estilística em português europeu ao texto completo do relatório em \LaTeX{}, preservando a estrutura do \textit{template}.'' & Aprovadas manualmente as correções linguísticas e confirmada a compilação correta e integridade das secções e referências. \\
   \arrayrulecolor{black}\bottomrule
 \end{tabularx}
 \end{table}
